@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+# private chat history - never commit
+memory.json
+*.zip
